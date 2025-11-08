@@ -1,0 +1,902 @@
+[
+  {
+    "id": 6,
+    "locality": "Riverside",
+    "price": 738874,
+    "size_sqft": 2322,
+    "rooms": 7,
+    "bathrooms": 1,
+    "floor": "2nd"
+  },
+  {
+    "id": 85,
+    "locality": "Riverside",
+    "price": 257065,
+    "size_sqft": 4505,
+    "rooms": 6,
+    "bathrooms": 1,
+    "floor": "1st"
+  },
+  {
+    "id": 96,
+    "locality": "Oceanfront",
+    "price": 458217,
+    "size_sqft": 3382,
+    "rooms": 2,
+    "bathrooms": 5,
+    "floor": "5th"
+  },
+  {
+    "id": 22,
+    "locality": "Eastside",
+    "price": 1778812,
+    "size_sqft": 2455,
+    "rooms": 7,
+    "bathrooms": 5,
+    "floor": "Ground"
+  },
+  {
+    "id": 99,
+    "locality": "Green Valley",
+    "price": 1523080,
+    "size_sqft": 3425,
+    "rooms": 5,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 74,
+    "locality": "Downtown",
+    "price": 1719943,
+    "size_sqft": 3301,
+    "rooms": 4,
+    "bathrooms": 1,
+    "floor": "1st"
+  },
+  {
+    "id": 53,
+    "locality": "Westside",
+    "price": 346737,
+    "size_sqft": 4459,
+    "rooms": 6,
+    "bathrooms": 3,
+    "floor": "5th"
+  },
+  {
+    "id": 31,
+    "locality": "Westside",
+    "price": 1320060,
+    "size_sqft": 2488,
+    "rooms": 1,
+    "bathrooms": 5,
+    "floor": "1st"
+  },
+  {
+    "id": 93,
+    "locality": "Mountain View",
+    "price": 1864320,
+    "size_sqft": 2800,
+    "rooms": 7,
+    "bathrooms": 5,
+    "floor": "1st"
+  },
+  {
+    "id": 19,
+    "locality": "Suburbia",
+    "price": 1218742,
+    "size_sqft": 2672,
+    "rooms": 2,
+    "bathrooms": 2,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 30,
+    "locality": "Westside",
+    "price": 262958,
+    "size_sqft": 4587,
+    "rooms": 1,
+    "bathrooms": 1,
+    "floor": "Ground"
+  },
+  {
+    "id": 75,
+    "locality": "Riverside",
+    "price": 1986308,
+    "size_sqft": 3669,
+    "rooms": 6,
+    "bathrooms": 3,
+    "floor": "3rd"
+  },
+  {
+    "id": 28,
+    "locality": "Green Valley",
+    "price": 1022137,
+    "size_sqft": 3652,
+    "rooms": 3,
+    "bathrooms": 4,
+    "floor": "Ground"
+  },
+  {
+    "id": 77,
+    "locality": "Midtown",
+    "price": 1399691,
+    "size_sqft": 2663,
+    "rooms": 3,
+    "bathrooms": 5,
+    "floor": "Ground"
+  },
+  {
+    "id": 38,
+    "locality": "Suburbia",
+    "price": 1085388,
+    "size_sqft": 1914,
+    "rooms": 3,
+    "bathrooms": 4,
+    "floor": "1st"
+  },
+  {
+    "id": 39,
+    "locality": "Oceanfront",
+    "price": 1297919,
+    "size_sqft": 4982,
+    "rooms": 6,
+    "bathrooms": 1,
+    "floor": "Ground"
+  },
+  {
+    "id": 97,
+    "locality": "Downtown",
+    "price": 1628940,
+    "size_sqft": 4601,
+    "rooms": 7,
+    "bathrooms": 1,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 30,
+    "locality": "Oceanfront",
+    "price": 580891,
+    "size_sqft": 2603,
+    "rooms": 2,
+    "bathrooms": 5,
+    "floor": "2nd"
+  },
+  {
+    "id": 70,
+    "locality": "Uptown",
+    "price": 392376,
+    "size_sqft": 4894,
+    "rooms": 5,
+    "bathrooms": 5,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 96,
+    "locality": "Green Valley",
+    "price": 254927,
+    "size_sqft": 3476,
+    "rooms": 4,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 20,
+    "locality": "Suburbia",
+    "price": 781534,
+    "size_sqft": 4793,
+    "rooms": 4,
+    "bathrooms": 2,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 71,
+    "locality": "Uptown",
+    "price": 748769,
+    "size_sqft": 819,
+    "rooms": 5,
+    "bathrooms": 5,
+    "floor": "1st"
+  },
+  {
+    "id": 6,
+    "locality": "Suburbia",
+    "price": 197497,
+    "size_sqft": 4029,
+    "rooms": 4,
+    "bathrooms": 2,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 76,
+    "locality": "Westside",
+    "price": 1908191,
+    "size_sqft": 1014,
+    "rooms": 3,
+    "bathrooms": 1,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 65,
+    "locality": "Downtown",
+    "price": 1027672,
+    "size_sqft": 3726,
+    "rooms": 2,
+    "bathrooms": 1,
+    "floor": "4th"
+  },
+  {
+    "id": 58,
+    "locality": "Riverside",
+    "price": 1236421,
+    "size_sqft": 2142,
+    "rooms": 3,
+    "bathrooms": 3,
+    "floor": "5th"
+  },
+  {
+    "id": 93,
+    "locality": "Oceanfront",
+    "price": 403520,
+    "size_sqft": 2870,
+    "rooms": 6,
+    "bathrooms": 2,
+    "floor": "Ground"
+  },
+  {
+    "id": 80,
+    "locality": "Eastside",
+    "price": 565000,
+    "size_sqft": 2285,
+    "rooms": 4,
+    "bathrooms": 3,
+    "floor": "4th"
+  },
+  {
+    "id": 36,
+    "locality": "Downtown",
+    "price": 1918963,
+    "size_sqft": 1562,
+    "rooms": 2,
+    "bathrooms": 3,
+    "floor": "Ground"
+  },
+  {
+    "id": 13,
+    "locality": "Riverside",
+    "price": 547691,
+    "size_sqft": 3811,
+    "rooms": 6,
+    "bathrooms": 2,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 85,
+    "locality": "Eastside",
+    "price": 1291446,
+    "size_sqft": 4820,
+    "rooms": 4,
+    "bathrooms": 1,
+    "floor": "3rd"
+  },
+  {
+    "id": 39,
+    "locality": "Westside",
+    "price": 213790,
+    "size_sqft": 4905,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 19,
+    "locality": "Eastside",
+    "price": 1073040,
+    "size_sqft": 3064,
+    "rooms": 7,
+    "bathrooms": 5,
+    "floor": "5th"
+  },
+  {
+    "id": 77,
+    "locality": "Uptown",
+    "price": 1754669,
+    "size_sqft": 4682,
+    "rooms": 4,
+    "bathrooms": 1,
+    "floor": "2nd"
+  },
+  {
+    "id": 72,
+    "locality": "Mountain View",
+    "price": 330593,
+    "size_sqft": 3987,
+    "rooms": 3,
+    "bathrooms": 1,
+    "floor": "3rd"
+  },
+  {
+    "id": 92,
+    "locality": "Mountain View",
+    "price": 720935,
+    "size_sqft": 1249,
+    "rooms": 3,
+    "bathrooms": 5,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 33,
+    "locality": "Oceanfront",
+    "price": 455230,
+    "size_sqft": 3863,
+    "rooms": 7,
+    "bathrooms": 2,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 29,
+    "locality": "Green Valley",
+    "price": 972432,
+    "size_sqft": 3895,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "1st"
+  },
+  {
+    "id": 39,
+    "locality": "Downtown",
+    "price": 1130815,
+    "size_sqft": 2706,
+    "rooms": 5,
+    "bathrooms": 2,
+    "floor": "4th"
+  },
+  {
+    "id": 10,
+    "locality": "Riverside",
+    "price": 329668,
+    "size_sqft": 3621,
+    "rooms": 4,
+    "bathrooms": 1,
+    "floor": "Ground"
+  },
+  {
+    "id": 49,
+    "locality": "Uptown",
+    "price": 137478,
+    "size_sqft": 2499,
+    "rooms": 2,
+    "bathrooms": 1,
+    "floor": "Ground"
+  },
+  {
+    "id": 37,
+    "locality": "Mountain View",
+    "price": 932732,
+    "size_sqft": 3047,
+    "rooms": 1,
+    "bathrooms": 2,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 76,
+    "locality": "Green Valley",
+    "price": 1507357,
+    "size_sqft": 1459,
+    "rooms": 2,
+    "bathrooms": 3,
+    "floor": "5th"
+  },
+  {
+    "id": 86,
+    "locality": "Midtown",
+    "price": 1496783,
+    "size_sqft": 3595,
+    "rooms": 5,
+    "bathrooms": 2,
+    "floor": "4th"
+  },
+  {
+    "id": 20,
+    "locality": "Mountain View",
+    "price": 849550,
+    "size_sqft": 4829,
+    "rooms": 3,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 80,
+    "locality": "Eastside",
+    "price": 740465,
+    "size_sqft": 3913,
+    "rooms": 6,
+    "bathrooms": 1,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 1,
+    "locality": "Riverside",
+    "price": 1275458,
+    "size_sqft": 4039,
+    "rooms": 7,
+    "bathrooms": 3,
+    "floor": "5th"
+  },
+  {
+    "id": 86,
+    "locality": "Mountain View",
+    "price": 1426372,
+    "size_sqft": 2563,
+    "rooms": 3,
+    "bathrooms": 1,
+    "floor": "4th"
+  },
+  {
+    "id": 51,
+    "locality": "Suburbia",
+    "price": 1648312,
+    "size_sqft": 866,
+    "rooms": 7,
+    "bathrooms": 1,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 44,
+    "locality": "Eastside",
+    "price": 1461333,
+    "size_sqft": 3021,
+    "rooms": 4,
+    "bathrooms": 1,
+    "floor": "2nd"
+  },
+  {
+    "id": 43,
+    "locality": "Westside",
+    "price": 628833,
+    "size_sqft": 2351,
+    "rooms": 2,
+    "bathrooms": 1,
+    "floor": "5th"
+  },
+  {
+    "id": 73,
+    "locality": "Westside",
+    "price": 420040,
+    "size_sqft": 4307,
+    "rooms": 1,
+    "bathrooms": 1,
+    "floor": "Ground"
+  },
+  {
+    "id": 59,
+    "locality": "Green Valley",
+    "price": 1402979,
+    "size_sqft": 3621,
+    "rooms": 4,
+    "bathrooms": 4,
+    "floor": "1st"
+  },
+  {
+    "id": 11,
+    "locality": "Westside",
+    "price": 1804339,
+    "size_sqft": 1438,
+    "rooms": 3,
+    "bathrooms": 5,
+    "floor": "Ground"
+  },
+  {
+    "id": 70,
+    "locality": "Suburbia",
+    "price": 1858064,
+    "size_sqft": 3619,
+    "rooms": 4,
+    "bathrooms": 5,
+    "floor": "4th"
+  },
+  {
+    "id": 65,
+    "locality": "Suburbia",
+    "price": 648766,
+    "size_sqft": 3688,
+    "rooms": 1,
+    "bathrooms": 1,
+    "floor": "2nd"
+  },
+  {
+    "id": 68,
+    "locality": "Green Valley",
+    "price": 718324,
+    "size_sqft": 2145,
+    "rooms": 6,
+    "bathrooms": 2,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 78,
+    "locality": "Westside",
+    "price": 1215335,
+    "size_sqft": 586,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "1st"
+  },
+  {
+    "id": 62,
+    "locality": "Riverside",
+    "price": 1813399,
+    "size_sqft": 2198,
+    "rooms": 5,
+    "bathrooms": 3,
+    "floor": "1st"
+  },
+  {
+    "id": 3,
+    "locality": "Mountain View",
+    "price": 1750884,
+    "size_sqft": 546,
+    "rooms": 4,
+    "bathrooms": 4,
+    "floor": "3rd"
+  },
+  {
+    "id": 94,
+    "locality": "Midtown",
+    "price": 351186,
+    "size_sqft": 4511,
+    "rooms": 2,
+    "bathrooms": 1,
+    "floor": "4th"
+  },
+  {
+    "id": 7,
+    "locality": "Oceanfront",
+    "price": 796015,
+    "size_sqft": 2032,
+    "rooms": 5,
+    "bathrooms": 3,
+    "floor": "3rd"
+  },
+  {
+    "id": 7,
+    "locality": "Eastside",
+    "price": 1969508,
+    "size_sqft": 3785,
+    "rooms": 5,
+    "bathrooms": 1,
+    "floor": "4th"
+  },
+  {
+    "id": 65,
+    "locality": "Downtown",
+    "price": 859892,
+    "size_sqft": 3402,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 46,
+    "locality": "Oceanfront",
+    "price": 458072,
+    "size_sqft": 594,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 77,
+    "locality": "Eastside",
+    "price": 1675758,
+    "size_sqft": 3278,
+    "rooms": 1,
+    "bathrooms": 5,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 5,
+    "locality": "Midtown",
+    "price": 1088295,
+    "size_sqft": 2041,
+    "rooms": 2,
+    "bathrooms": 3,
+    "floor": "5th"
+  },
+  {
+    "id": 63,
+    "locality": "Uptown",
+    "price": 298324,
+    "size_sqft": 2758,
+    "rooms": 3,
+    "bathrooms": 1,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 19,
+    "locality": "Westside",
+    "price": 851932,
+    "size_sqft": 1748,
+    "rooms": 1,
+    "bathrooms": 1,
+    "floor": "2nd"
+  },
+  {
+    "id": 15,
+    "locality": "Riverside",
+    "price": 1092059,
+    "size_sqft": 2272,
+    "rooms": 5,
+    "bathrooms": 1,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 37,
+    "locality": "Mountain View",
+    "price": 1779460,
+    "size_sqft": 1434,
+    "rooms": 3,
+    "bathrooms": 4,
+    "floor": "5th"
+  },
+  {
+    "id": 56,
+    "locality": "Uptown",
+    "price": 263471,
+    "size_sqft": 4357,
+    "rooms": 4,
+    "bathrooms": 4,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 6,
+    "locality": "Green Valley",
+    "price": 1271279,
+    "size_sqft": 4512,
+    "rooms": 1,
+    "bathrooms": 1,
+    "floor": "4th"
+  },
+  {
+    "id": 69,
+    "locality": "Downtown",
+    "price": 1435404,
+    "size_sqft": 4201,
+    "rooms": 1,
+    "bathrooms": 2,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 30,
+    "locality": "Midtown",
+    "price": 290974,
+    "size_sqft": 3112,
+    "rooms": 6,
+    "bathrooms": 5,
+    "floor": "Ground"
+  },
+  {
+    "id": 75,
+    "locality": "Suburbia",
+    "price": 719774,
+    "size_sqft": 4931,
+    "rooms": 1,
+    "bathrooms": 3,
+    "floor": "2nd"
+  },
+  {
+    "id": 72,
+    "locality": "Oceanfront",
+    "price": 1806433,
+    "size_sqft": 2181,
+    "rooms": 5,
+    "bathrooms": 3,
+    "floor": "2nd"
+  },
+  {
+    "id": 94,
+    "locality": "Suburbia",
+    "price": 1735838,
+    "size_sqft": 4765,
+    "rooms": 2,
+    "bathrooms": 4,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 34,
+    "locality": "Westside",
+    "price": 1669517,
+    "size_sqft": 817,
+    "rooms": 5,
+    "bathrooms": 3,
+    "floor": "Ground"
+  },
+  {
+    "id": 34,
+    "locality": "Eastside",
+    "price": 1499029,
+    "size_sqft": 3865,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 92,
+    "locality": "Mountain View",
+    "price": 755167,
+    "size_sqft": 2788,
+    "rooms": 1,
+    "bathrooms": 1,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 84,
+    "locality": "Westside",
+    "price": 1976028,
+    "size_sqft": 2591,
+    "rooms": 6,
+    "bathrooms": 1,
+    "floor": "1st"
+  },
+  {
+    "id": 31,
+    "locality": "Mountain View",
+    "price": 1316265,
+    "size_sqft": 3150,
+    "rooms": 3,
+    "bathrooms": 1,
+    "floor": "2nd"
+  },
+  {
+    "id": 39,
+    "locality": "Eastside",
+    "price": 679444,
+    "size_sqft": 3888,
+    "rooms": 1,
+    "bathrooms": 2,
+    "floor": "2nd"
+  },
+  {
+    "id": 31,
+    "locality": "Eastside",
+    "price": 198241,
+    "size_sqft": 1832,
+    "rooms": 4,
+    "bathrooms": 4,
+    "floor": "3rd"
+  },
+  {
+    "id": 76,
+    "locality": "Uptown",
+    "price": 1028130,
+    "size_sqft": 2458,
+    "rooms": 5,
+    "bathrooms": 3,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 88,
+    "locality": "Westside",
+    "price": 1415300,
+    "size_sqft": 2080,
+    "rooms": 6,
+    "bathrooms": 2,
+    "floor": "5th"
+  },
+  {
+    "id": 16,
+    "locality": "Uptown",
+    "price": 905132,
+    "size_sqft": 2149,
+    "rooms": 5,
+    "bathrooms": 1,
+    "floor": "4th"
+  },
+  {
+    "id": 14,
+    "locality": "Mountain View",
+    "price": 1874979,
+    "size_sqft": 1062,
+    "rooms": 6,
+    "bathrooms": 4,
+    "floor": "1st"
+  },
+  {
+    "id": 92,
+    "locality": "Mountain View",
+    "price": 708535,
+    "size_sqft": 1269,
+    "rooms": 6,
+    "bathrooms": 2,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 9,
+    "locality": "Downtown",
+    "price": 1360031,
+    "size_sqft": 2357,
+    "rooms": 2,
+    "bathrooms": 4,
+    "floor": "Ground"
+  },
+  {
+    "id": 19,
+    "locality": "Midtown",
+    "price": 1312048,
+    "size_sqft": 540,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 77,
+    "locality": "Suburbia",
+    "price": 1285965,
+    "size_sqft": 2625,
+    "rooms": 1,
+    "bathrooms": 2,
+    "floor": "Penthouse"
+  },
+  {
+    "id": 94,
+    "locality": "Eastside",
+    "price": 1652321,
+    "size_sqft": 4799,
+    "rooms": 5,
+    "bathrooms": 4,
+    "floor": "5th"
+  },
+  {
+    "id": 32,
+    "locality": "Oceanfront",
+    "price": 1044487,
+    "size_sqft": 665,
+    "rooms": 3,
+    "bathrooms": 4,
+    "floor": "3rd"
+  },
+  {
+    "id": 92,
+    "locality": "Suburbia",
+    "price": 1223473,
+    "size_sqft": 2223,
+    "rooms": 4,
+    "bathrooms": 5,
+    "floor": "2nd"
+  },
+  {
+    "id": 63,
+    "locality": "Midtown",
+    "price": 665666,
+    "size_sqft": 3948,
+    "rooms": 3,
+    "bathrooms": 5,
+    "floor": "1st"
+  },
+  {
+    "id": 27,
+    "locality": "Midtown",
+    "price": 505868,
+    "size_sqft": 2933,
+    "rooms": 1,
+    "bathrooms": 4,
+    "floor": "Top Floor"
+  },
+  {
+    "id": 61,
+    "locality": "Midtown",
+    "price": 158804,
+    "size_sqft": 3545,
+    "rooms": 7,
+    "bathrooms": 4,
+    "floor": "4th"
+  },
+  {
+    "id": 57,
+    "locality": "Mountain View",
+    "price": 1826026,
+    "size_sqft": 819,
+    "rooms": 1,
+    "bathrooms": 4,
+    "floor": "Penthouse"
+  }
+]
