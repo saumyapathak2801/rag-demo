@@ -32,12 +32,14 @@ This project is a demonstration of a Retrieval-Augmented Generation (RAG) system
 2.  **Create the database:**
     This script reads the `listings2.json` file, generates embeddings for each listing, and stores them in a ChromaDB database.
     ```bash
-    python create_database.py
+    python create_database.py --db-path my_database --listings-file my_listings.json
     ```
+    You can customize the database path and the listings file using the `--db-path` and `--listings-file` arguments. The default values are `db` and `listings2.json` respectively.
 
 3.  **Query the database:**
     Now you can query the database with a natural language query.
     ```bash
-    python query_database.py "Find me a house in Downtown with 3 rooms"
+    python query_database.py "Find me a house in Downtown with 3 rooms" --db-path my_database
     ```
+    You can specify the database path using the `--db-path` argument. The default value is `db`.
     The script will output a response from the Gemini model based on the retrieved listings.

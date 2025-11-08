@@ -2,6 +2,7 @@
 import chromadb
 import google.generativeai as genai
 import os
+import argparse
 
 from dotenv import load_dotenv
 
@@ -13,9 +14,9 @@ if not gemini_api_key:
     raise ValueError("GEMINI_API_KEY not found in environment variables.")
 genai.configure(api_key=gemini_api_key)
 
-def query_chroma_collection(collection_name='house_listings', query_text=''):
+def query_chroma_collection(db_path='db', collection_name='house_listings', query_text=''):
     """Queries a ChromaDB collection."""
-    client = chromadb.PersistentClient(path="db")
+    client = chromadb.PersistentClient(path=db_path)
     collection = client.get_collection(collection_name)
 
     # Generate embedding for the query
@@ -34,31 +35,33 @@ def query_chroma_collection(collection_name='house_listings', query_text=''):
     return results
 
 if __name__ == '__main__':
-    import argparse
-
     parser = argparse.ArgumentParser(description='Query the house listings database.')
     parser.add_argument('query', type=str, help='The natural language query.')
+    parser.add_argument('--db-path', type=str, default='db', help='The path to the ChromaDB database.')
     args = parser.parse_args()
-    query = args.query
+    query = args.query.strip()
 
     # Query the collection
-    search_results = query_chroma_collection(query_text=query)
+    search_results = query_chroma_collection(db_path=args.db_path, query_text=query)
 
-    # Create the prompt for the LLM
-    prompt = f"""
-    Query: {query}
-    
-    Search Results:
-    {search_results['documents'][0]}
-    
-    Please provide a summary of the search results in relation to the query.
-    """
+    if not search_results['documents'][0]:
+        print("No results found for your query.")
+    else:
+        # Create the prompt for the LLM
+        prompt = f"""
+        Query: {query}
+        
+        Search Results:
+        {search_results['documents'][0]}
+        
+        Please provide a summary of the search results in relation to the query.
+        """
 
-    # Call the Gemini API
-    model = genai.GenerativeModel('models/gemini-pro-latest')
-    response = model.generate_content(prompt)
+        # Call the Gemini API
+        model = genai.GenerativeModel('models/gemini-pro-latest')
+        response = model.generate_content(prompt)
 
-    # Print the response
-    print("LLM Response:")
-    print(response.text)
+        # Print the response
+        print("LLM Response:")
+        print(response.text)
 

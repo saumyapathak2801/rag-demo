@@ -3,7 +3,7 @@ import chromadb
 import json
 import os
 import google.generativeai as genai
-import pandas as pd
+import argparse
 
 from dotenv import load_dotenv
 
@@ -15,9 +15,9 @@ if not gemini_api_key:
     raise ValueError("GEMINI_API_KEY not found in environment variables.")
 genai.configure(api_key=gemini_api_key)
 
-def create_chroma_collection(collection_name='house_listings'):
+def create_chroma_collection(db_path='db', collection_name='house_listings'):
     """Creates a ChromaDB collection."""
-    client = chromadb.PersistentClient(path="db")
+    client = chromadb.PersistentClient(path=db_path)
     collection = client.get_or_create_collection(collection_name)
     return collection
 
@@ -50,12 +50,17 @@ def generate_embeddings_and_store(collection, listings):
     print(f"Successfully added {len(listings)} listings to the '{collection.name}' collection.")
 
 if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description='Create a ChromaDB database from house listings.')
+    parser.add_argument('--db-path', type=str, default='db', help='The path to the ChromaDB database.')
+    parser.add_argument('--listings-file', type=str, default='listings2.json', help='The path to the listings JSON file.')
+    args = parser.parse_args()
+
     # Load the listings data
-    with open('listings2.json', 'r') as f:
+    with open(args.listings_file, 'r') as f:
         listings_data = json.load(f)
 
     # Create ChromaDB collection
-    house_listings_collection = create_chroma_collection()
+    house_listings_collection = create_chroma_collection(db_path=args.db_path)
 
     # Generate embeddings and store the data
     generate_embeddings_and_store(house_listings_collection, listings_data)
